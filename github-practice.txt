@@ -4,3 +4,6 @@ I am learning GitHub.
 I can create files.
 I can upload projects.
 I can track code changes.
+I can edit existing files.
+I can make changes.
+I am learning commits.
